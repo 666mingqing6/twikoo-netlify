@@ -2,7 +2,7 @@
   "name": "twikoo-netlify",
   "private": true,
   "dependencies": {
-    "twikoo-netlify": "2.0.13"
+    "twikoo-netlify": "2.0.15"
   },
   "engines": {
     "node": ">=22.12.0"
